@@ -1150,3 +1150,21 @@ html.konami .grain { opacity: .9; }
 .boundaries>div{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;line-height:1.55}
 @media(max-width:900px){.living-intro,.open-loops,.boundaries{grid-template-columns:1fr}.life-grid{grid-template-columns:1fr}.life-card{min-height:0}.boundaries>div{grid-template-columns:1fr}.living-manifesto{font-size:2.15rem}}
 
+
+/* Always-visible path back to the academic homepage on small screens (primary nav is hidden below 900px). */
+.nav-academic {
+  display: none;
+  font-family: var(--mono);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-decoration: none;
+  padding: .4rem .7rem;
+  border-radius: 999px;
+  color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .nav-academic { display: inline-flex; align-items: center; }
+}

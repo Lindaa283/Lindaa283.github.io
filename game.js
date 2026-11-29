@@ -41,7 +41,7 @@ const TRACKS = [
 const EVENTS = [
   {
     tag: 'Q1 · THE MOVE', title: 'The flight is booked.',
-    body: 'An international joint programme means two universities, two grading systems and one visa that does not care about your feelings. You land with a suitcase and a laptop.',
+    body: 'An international 3+1 programme means two universities and two grading systems. You land with a suitcase and a laptop.',
     choices: [
       { t: 'Front-load the coursework. Earn the room to move later.', fx: { cred: 6, energy: -6 }, say: 'Boring first. Interesting later.' },
       { t: 'Open the shop in week one. Cash buys options.', fx: { cash: 14, mom: 8, energy: -8, cred: -2 }, say: 'Rent does not wait for me to settle in.' },
@@ -59,7 +59,7 @@ const EVENTS = [
   },
   {
     tag: 'Q3 · THE FEED', title: 'A post does 37,000 views.',
-    body: 'One video about learning in public outruns everything else you have made. The replies are half founders, half people telling a 21-year-old girl what she should do instead.',
+    body: 'One video about learning in public outruns everything else you have made. The replies are half founders, half people telling you what you should do instead.',
     choices: [
       { t: 'Ride it. Ship something publicly every week.', fx: { mom: 20, energy: -7, cred: 2 }, say: 'Attention is a currency with an expiry date.' },
       { t: 'Convert it. Point the traffic at the shop.', fx: { cash: 18, mom: 6, energy: -5 }, say: 'Views do not pay the Revolut bill.' },
@@ -67,7 +67,7 @@ const EVENTS = [
     ],
   },
   {
-    tag: 'Q4 · iGEM', title: 'The team needs a Human Practices lead.',
+    tag: 'Q4 · iGEM', title: 'The team needs someone for Outreach, Public Affairs and Sponsorship.',
     body: 'Synthetic biology, bio-based polyamide PA54, stakeholder interviews, sponsors, outreach. Unpaid. Enormous. The medal is decided in November.',
     choices: [
       { t: 'Take it. Run the whole external programme.', fx: { cred: 10, mom: 8, energy: -12 }, say: 'Gold or nothing. Mostly gold.' },
@@ -123,14 +123,14 @@ const ENDINGS = [
     gate: (s) => s.arcade && s.leaks <= 3 && s.capital >= 70 && s.cash >= 55
                  && s.mom >= 70 && s.cred >= 65 && s.energy >= 35,
     mult: 41,
-    body: 'It took longer than the tweet implied. The shop became a platform, the platform threw off cash, the cash became positions, and the positions became a holding company with a very silly name. She flies to Vice City for the signing and wears the Teto wig to the board photo on purpose. Somewhere a 21-year-old reads about it and decides she is not an NPC either.',
+    body: 'It took longer than the tweet implied. The shop became a platform, the platform threw off cash, the cash became positions, and the positions became a holding company with a very silly name. She flies to Vice City for the signing and wears the Teto wig to the board photo on purpose. Somewhere a student reads about it and decides she is not an NPC either.',
   },
   {
     /* checked early: running her into the ground overrides every good outcome */
     id: 'burnout', name: 'BURNOUT', rank: 'THE ENDING NOBODY POSTS', img: 'img/fig-04.jpg',
     gate: (s) => s.energy <= 12,
     mult: 0.4,
-    body: 'Everything was working. That was the problem — nothing felt safe to drop. The shop goes unanswered for three weeks, the lab notebook stops, and the posting stops first of all. She comes back, because she is 21 and that is what 21 does. But the quarter you lost here was the cheapest thing you could have bought with a REST token.',
+    body: 'Everything was working. That was the problem — nothing felt safe to drop. The shop goes unanswered for three weeks, the lab notebook stops, and the posting stops first of all. She comes back, because that is what she does. But the quarter you lost here was the cheapest thing you could have bought with a REST token.',
   },
   {
     id: 'capitalist', name: 'THE PRETTY CAPITALIST', rank: 'BEST REALISTIC ENDING', img: 'img/fig-03.jpg',

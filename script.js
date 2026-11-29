@@ -378,7 +378,7 @@ if ('IntersectionObserver' in window && !reduceMotion) {
       'clear       wipe this',
     ].join('<br>')),
 
-    whoami: () => say('Linda. 21. Pharmaceutical science by day, AI shop and research tools by night, writing it all down either way. Currently applying to things that are hard to get into.'),
+    whoami: () => say('Linda (Xiaofan Wang). Pharmaceutical science undergraduate on a 3+1 dual-degree programme (Nanjing Tech / TU Dublin, expected June 2027). I also run a small AI shop and build research tools, and I write the work down as it happens.'),
 
     ls: () => say(FILES.map((f) => `<span class="f">${f}</span>`).join('&nbsp;&nbsp;')),
 
